@@ -22,7 +22,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Live Conference Interpreter · Effective 21 December 2026</p>
+  <p class="muted">Live Conference Interpreter · Effective 23 December 2026</p>
   <div class="summary">
     <strong>In short:</strong> Live Conference Interpreter collects no personal data, and we receive nothing from it.
     <ul>
@@ -30,10 +30,11 @@
       <li>The audio of a talk, its transcript and its translation are never sent to us. They go elsewhere only when you send them yourself.</li>
       <li>There are no accounts, no advertising and no tracking, and the app has no analytics of its own.</li>
       <li>On iPhone and iPad, the languages Apple doesn’t translate use Google Translate (ML Kit) on your device. If you use them, ML Kit sends Google anonymous usage statistics, never your text. <a href="#google">Details</a></li>
+      <li>On Android, all translation and photo text recognition use ML Kit on your device, with the same anonymous statistics and never your text. <a href="#android">Details</a></li>
     </ul>
   </div>
   <h2>Audio and transcripts</h2>
-  <p>The app uses the microphone only while a session is running. The audio is turned into text and translated on your iPhone or iPad. Each session also keeps a recording of the talk and of its spoken translation, so you can play them back with the transcript; you can turn either recording off in Settings › Recording. Recordings, transcripts and translations are saved in Sessions, on your device only, and are never sent to us or anyone else. You can delete them at any time, and deleting the app deletes them too.</p>
+  <p>The app uses the microphone only while a session is running. The audio is turned into text and translated on your device. Each session also keeps a recording of the talk and of its spoken translation, so you can play them back with the transcript; you can turn either recording off in Settings › Recording. Recordings, transcripts and translations are saved in Sessions, on your device only, and are never sent to us or anyone else. You can delete them at any time, and deleting the app deletes them too.</p>
   <h2>Identify Speakers</h2>
   <p>Identify Speakers works out which voice said each line by analysing a session’s recording on your device. Speakers are numbered (Speaker 1, Speaker 2…); the app doesn’t recognise who anyone is, and names you give speakers stay in that session. No voice data leaves your device.</p>
   <h2>Home Screen widget</h2>
@@ -46,8 +47,12 @@
   <h2 id="google">Google Translate languages (iPhone and iPad)</h2>
   <p>Apple’s on-device translation doesn’t cover every language. For the ones it lacks (Bengali, Catalan, Croatian, Czech, Greek, Gujarati, Hungarian, Kannada, Marathi, Romanian, Slovak, Slovenian, Tamil, Telugu and Urdu), the iPhone and iPad app uses Google’s ML Kit, which also translates on your device. Each of these languages is a file of about 30 MB that the app downloads from Google only after you agree to it. Google receives the standard information of a download request, such as your IP address. After that, these languages translate without an internet connection. The text you translate, and the talk’s audio and transcript, are never sent to Google, to us or to anyone else.</p>
   <p>When you download or translate one of these languages, ML Kit sends Google diagnostics and usage statistics. Google lists these as device information (such as model and iOS version), the app’s identifier and version, a per-installation identifier that isn’t meant to identify you or your device, performance figures such as how long a translation took, the kind of event and any error code, and the two languages being translated. ML Kit also uses Google’s Firebase services for its own settings. This data isn’t linked to you and isn’t used to track you; Google says it uses it for diagnostics and usage analytics, and none of it reaches us. If you never choose one of these languages, ML Kit isn’t used. The Mac app doesn’t include ML Kit. For details, see Google’s <a href="https://developers.google.com/ml-kit/ios-data-disclosure">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Privacy Policy</a>. Translations in these languages are powered by <a href="https://cloud.google.com/translate">Google Translate</a>.</p>
+  <h2 id="android">Android</h2>
+  <p>The Android app works the same way, with these differences. Speech recognition, translation and spoken interpretation run on your phone or tablet; the spoken translation uses the offline voices of your device’s text-to-speech engine. The speech models (from Hugging Face and the sherpa-onnx project on GitHub) and the optional Qwen model for Minutes, Mind Map and Talk are downloaded only when you tap Download; those sites receive the standard information of a download request, such as your IP address.</p>
+  <p>All translation, the text recognition in Translate › Photo and the detection of a photo’s language use Google’s ML Kit on your device. Translation languages are files of about 30 MB that the app downloads from Google; text recognition is built into the app. The talk’s audio, its transcript, the text you translate and your photos are never sent to Google, to us or to anyone else. ML Kit sends Google the diagnostics and usage statistics described above (device information such as model and Android version, the app’s identifier and version, per-installation identifiers that aren’t meant to identify you or your device, performance figures, event types, error codes and the languages being translated), and uses Google’s Firebase services for its own settings. This data isn’t linked to you and isn’t used to track you, and none of it reaches us. See Google’s <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure for Android</a>.</p>
+  <p>If you set up your own email account, its app password is encrypted with a key kept in the Android Keystore and sent only to your email provider. Sessions, recordings and settings stay in the app’s own storage, which isn’t included in device backups. The app shows a notification while it listens, so you always know the microphone is in use.</p>
   <h2>Purchases</h2>
-  <p>Subscriptions and the lifetime purchase are handled entirely by Apple through the App Store. We never see your payment details or Apple Account. The app checks what you have bought through Apple’s StoreKit, on your device.</p>
+  <p>On iPhone, iPad and Mac, subscriptions and the lifetime purchase are handled entirely by Apple through the App Store; the app checks what you have bought through Apple’s StoreKit, on your device. On Android they are handled entirely by Google Play; the app checks what you have bought through Google Play Billing. We never see your payment details, Apple Account or Google Account.</p>
   <h2>Settings and diagnostics</h2>
   <p>Your languages and preferences are stored on your device. If you run sessions, the app also keeps a small technical log (delay, memory, temperature state and battery level) in its own folder on your device. It is never sent anywhere.</p>
   <h2>Children</h2>
